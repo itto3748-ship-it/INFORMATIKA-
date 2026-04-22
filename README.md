@@ -1,0 +1,2 @@
+# INFORMATIKA-
+informatika latihan 
